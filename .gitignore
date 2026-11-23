@@ -1,0 +1,32 @@
+# Provider and module caches
+.terraform/
+
+# State and plans: never commit (state holds secrets in plain text)
+*.tfstate
+*.tfstate.*
+*.tfplan
+tfplan
+crash.log
+crash.*.log
+
+# Variable files may contain secrets; commit only *.example.tfvars
+*.tfvars
+*.tfvars.json
+!*.example.tfvars
+
+# CLI overrides and config
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# Generated output from Phase 1
+00-local/site/
+*.svg
+
+# Claude Code local settings
+.claude/settings.local.json
+
+.DS_Store
